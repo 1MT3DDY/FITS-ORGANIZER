@@ -1,0 +1,7 @@
+data/
+*.fits
+*.fit
+*.fits.gz
+*.db
+__pycache__/
+.venv/

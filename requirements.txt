@@ -1,0 +1,5 @@
+Up to this point i'm using:
+
+astropy
+fastapi
+uvicorn
